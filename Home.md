@@ -1,1 +1,1 @@
-Welcome to the eslint-config wiki!
+1. [Version 3 Migration](https://github.com/lipemat/eslint-config/wiki/Version-3-Migration)
