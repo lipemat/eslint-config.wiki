@@ -2,6 +2,9 @@
 
 Version 4 is using ESLint version 9 so all ESLint configurations must be updated to the `eslint.config.js` structure. The migration guide [may be found here](https://eslint.org/docs/latest/use/configure/migration-guide).
 
+## ESLint
+Change the major version of ESLint from 8 to 9 in the project's `package.json` file.
+
 ## Specific To @lipemat Packages
 
 1. Must use version 2+ of `@lipemat/js-boilerplate-svelte`
