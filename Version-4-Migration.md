@@ -5,7 +5,7 @@ Version 4 is using ESLint version 9 so all ESLint configurations must be updated
 ## Specific To @lipemat Packages
 
 1. Must use version 2+ of `@lipemat/js-boilerplate-svelte`
-2. Must kill `.eslintrc` file in favor of a `esling.config.mjs` file with the following contents
+2. Must kill `.eslintrc` file in favor of a `eslint.config.mjs` file with the following contents
 
 ```js
 import config from '@lipemat/eslint-config';
